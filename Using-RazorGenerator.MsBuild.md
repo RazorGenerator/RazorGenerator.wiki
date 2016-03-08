@@ -26,6 +26,16 @@ The target file assumes some default values for properties and itemgroups. These
 </ItemGroup>
 ```
 
+If you have already included the files in your project, prevent including them twice by setting the `InProject` element:
+
+```
+<ItemGroup>
+    <RazorSrcFiles Include="Views\**\*.cshtml">
+      <InProject>false</InProject>
+    </RazorSrcFiles>
+</ItemGroup>
+```
+
 - `RazorViewsCodeGenDirectory` - the directory at which files are precompiled to. Defalts to `obj/CodeGen` directory. You can change this by specifying a value for this property from your csproj
 
 ```
