@@ -36,7 +36,7 @@ If you have already included the files in your project, prevent including them t
 </ItemGroup>
 ```
 
-- `RazorViewsCodeGenDirectory` - the directory at which files are precompiled to. Defalts to `obj/CodeGen` directory. You can change this by specifying a value for this property from your csproj
+- `RazorViewsCodeGenDirectory` - the directory at which files are precompiled to. Defaults to `obj/CodeGen` directory. You can change this by specifying a value for this property from your csproj
 
 ```
 <RazorViewsCodeGenDirectory>$(Temp)\Myproject\RazorTempFiles\</RazorViewsCodeGenDirectory>
